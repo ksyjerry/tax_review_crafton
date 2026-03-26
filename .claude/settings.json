@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(/.claude/skills/tax-review/**)",
+      "Edit(/.claude/skills/ocr-vision/**)",
+      "Edit(/.claude/skills/pwc-llm/**)"
+    ],
+    "additionalDirectories": [
+      "/Users/jkim564/Documents/ai/tax_contract/.claude/skills"
+    ]
+  }
+}

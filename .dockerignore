@@ -1,0 +1,13 @@
+__pycache__
+*.pyc
+.env
+temp/
+.git
+node_modules
+.next
+PwC Cowork/
+계약서/
+docs/
+*.md
+!backend/requirements.txt
+!backend/prompts/knowledge/*.md
